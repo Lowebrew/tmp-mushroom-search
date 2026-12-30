@@ -1,2 +1,0 @@
-# tmp-mushroom-search
-temp
